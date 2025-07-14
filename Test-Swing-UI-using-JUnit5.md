@@ -1,4 +1,4 @@
-# Test Swing UI using JUnit5
+## Design
 
 With JUnit5 the design approach changes. The allow Windowtester to check your Swing UI the following information must be provided:
 
@@ -10,7 +10,7 @@ Windowtester will provide you access to the UIContext, which allows you:
 - To apply checks on your UI
 - To interact with your UI
 
-## Unit test class
+## Write a Unit test class
 
 The following example illustrates the basic unit test class design:
 
