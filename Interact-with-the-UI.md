@@ -1,3 +1,0 @@
-## Mouse interaction
-
-## Keyboard interaction
