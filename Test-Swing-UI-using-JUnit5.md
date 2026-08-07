@@ -33,7 +33,7 @@ class DialogTest {
 }
 ```
 
-1. @ExtendsWith(WindowtesterExtension.class)
+### @ExtendsWith(WindowtesterExtension.class)
 
 Set the overall extension so Windowtester can provide you maximum support on your test class.
 The extension will support 2 annotations:
@@ -41,7 +41,7 @@ The extension will support 2 annotations:
 - @UIUnderTest
 - @SwingUIContext
 
-2. @UIUnderTest
+### @UIUnderTest
 
 This annotation marks the UI under test, the UI object that represents the visible object to run your tests on.
 This annotation is optional.
@@ -58,7 +58,7 @@ This object is normally:
 
 But it can be basically any Swing UI class which can be drawn right away.
 
-Optionally it can take come with some parameters:
+#### Optionally it can take come with some parameters
 
 | Parameter | Default | Descripton | Global Configuration |
 |-----------|---------|------------|----------------------|
@@ -66,12 +66,13 @@ Optionally it can take come with some parameters:
 | width  | 400 | Set the window width  | windowtester.width |
 | height | 300 | Set the window height | windowtester.height |
 
-Use the global configuration switch to set the dimension for all tests at once.
+
+The global configuration switch are available from v6.1.3 onwards and can be used to set the dimension for all tests at once.
 Any indivdual value placed at @UIUnderTest will overwrite the global configuration.
 
-3. @SwingUIContext
+### @SwingUIContext
 
 This context can be injected as method parameter on every @Test method.
-It provides you the access to operate on the UI (e.g. move the mouse, enter keyboard strokes) as well as run condition check on your current UI.
+It provides you the access to operate on the UI (e.g. move the mouse, enter keyboard strokes) as well as run condition checks on your current UI.
 
 
