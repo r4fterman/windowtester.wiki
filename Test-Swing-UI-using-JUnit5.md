@@ -31,8 +31,7 @@ class DialogTest {
     ui.click(new JButtonLocator("Yes"));
   }
 }
-``
-`
+```
 
 1. @ExtendsWith(WindowtesterExtension.class)
 
@@ -46,6 +45,7 @@ The extension will support 2 annotations:
 
 This annotation marks the UI under test, the UI object that represents the visible object to run your tests on.
 This annotation is optional.
+
 If used, instantiate the object and Windowtester will take care to make your UI visible.
 If not used you have to render your UI by yourself, e.g. in the @BeforeEach method.
 
@@ -57,6 +57,17 @@ This object is normally:
 - A panel
 
 But it can be basically any Swing UI class which can be drawn right away.
+
+Optionally it can take come with some parameters:
+
+| Parameter | Default | Descripton | Global Configuration |
+|-----------|---------|------------|----------------------|
+| title  | <empty> | Set the window title | windowtester.title |
+| width  | 400 | Set the window width  | windowtester.width |
+| height | 300 | Set the window height | windowtester.height |
+
+Use the global configuration switch to set the dimension for all tests at once.
+Any indivdual value placed at @UIUnderTest will overwrite the global configuration.
 
 3. @SwingUIContext
 
