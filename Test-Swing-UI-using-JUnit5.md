@@ -1,9 +1,9 @@
 ## Design
 
-With JUnit5 the design approach changes. The allow Windowtester to check your Swing UI the following information must be provided:
+With JUnit5 the design approach changes. To allow Windowtester to check your Swing UI the following information must be provided:
 
 - The object that represent the UI under test
--- Windowtester will take to display this UI reducing your code
+-- Windowtester will take it to display this UI reducing your code
 
 Windowtester will provide you access to the UIContext, which allows you:
 
