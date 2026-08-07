@@ -18,7 +18,7 @@ The following example illustrates the basic unit test class design:
 @ExtendWith(WindowtesterExtension.class)
 class DialogTest {
 
-  @UIUnderTest
+  @UIUnderTest(title="My test pane", width=800, height=600)
   private JDialog dialog = new SimpleDialog();
 
   @Test
